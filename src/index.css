@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme{
+    --color-primary: #303b4b;
+    --color-secondary: #f3f4f6;
+}
+
+@layer components{
+    .btn-navbar{
+        @apply p-2 rounded bg-slate-300/50 cursor-pointer hover:bg-slate-200/50 duration-200
+    }
+    .p-public{
+    @apply px-4 md:px-20;
+}
+}
+a.active{
+    text-decoration: underline;
+}
